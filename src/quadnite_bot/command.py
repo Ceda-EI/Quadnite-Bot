@@ -30,11 +30,11 @@ class Context:
         if command.regex:
             self.match = command.regex.search(event.msg.text)
 
-    def reply(self, text: str):
+    def reply(self, text: str, **kwargs):
         self.bot.rpc.send_msg(
             self.accid,
             self.event.msg.chat_id,
-            MsgData(text),
+            MsgData(text, **kwargs),
         )
 
 
