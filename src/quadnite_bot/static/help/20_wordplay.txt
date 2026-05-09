@@ -1,0 +1,8 @@
+Wordplay
+
+/question - Get a random question
+/word - Get a random word
+/words [n] - Get n random words
+/weebify [text] - Weebifies the given text
+/absurdify [text] - mAke tExT aBSUrd
+/expand [word] - Expands a given abbreviation

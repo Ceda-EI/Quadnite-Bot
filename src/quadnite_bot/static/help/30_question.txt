@@ -1,0 +1,8 @@
+Ask a question
+
+/<command> [question]
+
+/is       /are   /can
+/will     /did   /shall
+/was      /do    /does
+/should

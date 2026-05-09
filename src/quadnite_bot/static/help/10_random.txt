@@ -1,0 +1,5 @@
+Random
+
+/coin - Tosses a coin
+/wiki [search term] - Search Wikipedia
+/arch_wiki [search term] - Search the Arch wiki

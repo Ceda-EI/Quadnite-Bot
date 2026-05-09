@@ -1,0 +1,42 @@
+Roleplay
+
+/<command> [@user1] [@user2] ... [@userN] [message]
+
+(All arguments to the commands are optional)
+
+/angry       /bite
+/blush       /bored
+/bonk        /boop
+/chase       /cheer
+/cringe      /cry
+/cuddle      /dab
+/dance       /die
+/eat         /facepalm
+/feed        /glomp
+/happy       /hate
+/holdhands   /hide
+/highfive    /hug
+/kill        /kiss
+/laugh       /lick
+/love        /lurk
+/nervous     /no
+/nom         /nuzzle
+/panic       /pat
+/peck        /poke
+/pout        /run
+/shoot       /shrug
+/sip         /slap
+/sleep       /snuggle
+/stab        /tease
+/think       /thumbsup
+/tickle      /triggered
+/twerk       /wag
+/wave        /wink
+/yes
+
+
+Examples:
+
+/hug @foobar
+/slap making me angry
+/holdhands @baz biz
